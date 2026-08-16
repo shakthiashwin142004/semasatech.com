@@ -1,0 +1,116 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SEMASA TECHNOLOGY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="login-page" id="loginPage">
+    <form class="auth-card" id="loginForm">
+      <b class="logo">SMS</b>
+      <p>SEMASA TECHNOLOGY</p>
+      <h1>Welcome.</h1>
+      <label>Email address
+        <input id="loginEmail" type="email" required placeholder="you@email.com">
+      </label>
+      <button>Enter website →</button>
+      <button type="button" class="link" id="showRegister">New here? Register</button>
+    </form>
+  </section>
+
+  <section class="register-page" id="registerPage">
+    <form class="auth-card register-card" id="registerForm">
+      <button type="button" class="close" id="closeRegister">×</button>
+      <p>SEMASA TECHNOLOGY</p>
+      <h2>Create registration</h2>
+      <div class="form-grid">
+        <label>Name<input required></label>
+        <label>Contact number<input type="tel" required></label>
+        <label>Country<input required></label>
+        <label>State<input required></label>
+        <label>Email address<input type="email" required></label>
+        <label>Age<input type="number" min="16" required></label>
+        <label>Course<input required></label>
+        <label>Department<input required></label>
+      </div>
+      <button>Complete registration →</button>
+    </form>
+  </section>
+
+  <header>
+    <a href="#about" class="brand"><b class="logo">SMS</b> SEMASA TECHNOLOGY</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#overview">Overview</a>
+      <a href="#projects">Previous projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#tools">More tools</a>
+      <a href="#domain">General domain</a>
+      <button id="registerMenu">Registration</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p>BUSINESS APPLICATIONS THAT MAKE WORK SIMPLER</p>
+      <h1>Better systems.<br><em>Better care.</em></h1>
+      <p>SEMASA TECHNOLOGY builds practical web and mobile applications for businesses.</p>
+      <a class="button" href="#contact">Talk to our team →</a>
+      <a class="button yellow" href="#contact">Start a project →</a>
+
+      <div class="steps">
+        <article><small>01</small><b>Discover</b><span>Understand needs</span></article>
+        <article><small>02</small><b>Design</b><span>Plan the system</span></article>
+        <article><small>03</small><b>Deliver</b><span>Build for growth</span></article>
+      </div>
+    </section>
+
+    <section id="overview">
+      <p>01 / OVERVIEW</p>
+      <h2>Technology built for everyday decisions.</h2>
+      <p>We create reliable applications that turn complex records and workflows into simple tools for your organisation.</p>
+      <p>Whether you manage patients, students, medicines, employees, or customers, we help your team access the right information at the right time.</p>
+    </section>
+
+    <section class="dark" id="projects">
+      <p>02 / CORE WORK</p>
+      <h2>Software for essential businesses.</h2>
+      <div class="services">
+        <article><b>Hospital systems</b><p>Patient records, appointments, staff workflows, and dashboards.</p></article>
+        <article><b>College platforms</b><p>Student, course, attendance, and campus management.</p></article>
+        <article><b>Pharmacy solutions</b><p>Medicine stock, orders, customer details, and operations.</p></article>
+        <article><b>Custom app development</b><p>Web and mobile applications for your business goals.</p></article>
+      </div>
+    </section>
+
+    <section id="about">
+      <p>03 / ABOUT SEMASA TECHNOLOGY</p>
+      <h2>Useful software starts with understanding people.</h2>
+      <p>SEMASA TECHNOLOGY supports hospitals, colleges, pharmacies, and growing businesses with dependable software.</p>
+      <p>We understand people, processes, and goals before building a solution. Our products reduce manual work, support faster decisions, and improve service.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <p>04 / CONTACT</p>
+      <h2>Let’s build something useful.</h2>
+      <a href="mailto:hello@semasatech.com">HELLO@SEMASATECH.COM</a>
+      <a href="tel:4002341234">400-234-1234</a>
+      <address>Villupuram, Villupuram,<br>Tamil Nadu, India, 605-602</address>
+    </section>
+
+    <section id="tools"><h2>More tools</h2><p>Web apps, mobile apps, data systems, cloud services, and technical support.</p></section>
+    <section id="domain"><h2>General domain</h2><p>Business application development and information technology solutions.</p></section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> SEMASA TECHNOLOGY
+    <button id="share">Share this website</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
